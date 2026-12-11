@@ -9,3 +9,10 @@ Good examples of this genre are:
 	3. _The Autobiography of Malcolm X_ by Malcolm X and Alex Haley (Autobiography)
 
 The key distinction between the two lies in authorship. An **autobiography** is written in the first person by the subject themselves, drawing directly on personal memory, diaries, and self-reflection to offer an intimate, subjective account of their own journey. Conversely, a **biography** is written in the third person by another author, requiring extensive primary and secondary research—including interviews, letters, public records, and historical archives—to reconstruct the subject's life objectively while still weaving a compelling, humanizing narrative.
+
+
+
+
+[Documentaries](content/category-02/documentaries)
+[Food Writing](content/category-02/food-writing.md)
+[Personal Essays](content/category-02/personal-essays.md)

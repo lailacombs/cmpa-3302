@@ -15,3 +15,7 @@ title: How to Elevate Your Journal
 - Follow a visual theme according to the season in which the stories take place.
 
 
+
+[Beloved Journals](content/category-03/beloved-journals.md)
+[Journaling](content/category-03/journaling.md)
+[Journaling Benefits](content/category-03/journaling-benefits.md)

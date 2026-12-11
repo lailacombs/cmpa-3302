@@ -9,3 +9,16 @@ Instead of grumbling about this truth, writers should advocate for or select cov
  
 ![A book cover of the novel Laura](laura-cover.jpg)
 ![A cover for Pride and Prejudice](jane-austen-cover.jpg)
+
+
+
+[Admired Author](content/category-05/admired-authors.md)
+[Novels](content/category-05/novels.md)
+[How to Show and Not Tell](content/category-05/show-don't-tell.md)
+
+
+
+
+
+
+
