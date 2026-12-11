@@ -10,5 +10,7 @@ Poetry Foundation describes a poem as,
 **Poetry** serves as a uniquely condensed, expressive creative writing outlet that prioritizes rhythm, imagery, and emotional resonance over traditional plot or linear explanation By stripping language down to its sharpest, most deliberate words, poetry allows writers to capture complex feelings, fleeting sensory moments, and deep personal truths within tight boundaries—whether through structured forms like sonnets and haikus or the open experimentation of free verse.
 
 
+[How to Read Poetry](content/category-04/how-to-read-poetry.md)
 [How to Write a Poem](content/category-04/how-to-write-a-poem.md)
 [Poetry Inspiration](content/category-04/poetry-inspo.md)
+[Shaping Poetry](content/category-04/shaping-poetry.md)

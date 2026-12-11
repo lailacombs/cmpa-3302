@@ -1,5 +1,6 @@
 ---
 title: Prose
+introduction: Prose is everyday writing structured in natural sentences and paragraphs, forming the backbone of novels, short stories, essays, and articles.
 ---
 ## Category 05 index page
 

@@ -5,5 +5,7 @@ Inspiration for poetry can come from anywhere. Most people are inspired by **nat
 
 
 
+[How to Read Poetry](content/category-04/how-to-read-poetry.md)
 [How to Write a Poem](content/category-04/how-to-write-a-poem.md)
+[Shaping Poetry](content/category-04/shaping-poetry.md)
 [What is Poetry](content/category-04/what-is-poetry.md)

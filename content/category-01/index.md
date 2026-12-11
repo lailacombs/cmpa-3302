@@ -1,5 +1,6 @@
 ---
-title: Scriptwriting
+title: Scriptwriting 12.10.26
+introduction: Scriptwriting is the craft of building visual, dialogue-driven stories formatted specifically for performance on stage, screen, or audio.
 ---
 ## Scriptwriting Index Page
 

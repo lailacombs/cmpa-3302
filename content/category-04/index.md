@@ -1,5 +1,6 @@
 ---
-title: Poetry
+title: Poetry 12.10.26
+introduction: Poetry uses rhythm, imagery, and deliberate line breaks to capture deep feelings and big ideas in just a few well-chosen words.
 ---
 ## Category 04 index page
 
