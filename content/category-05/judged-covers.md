@@ -1,7 +1,7 @@
 ---
 title: Judging Covers 12.10.26
 ---
-They say "Don't judge a book by itis cover," one reason for this is because novels are possibly most likely to be judged by first appearance of any peace of creative writing. It's near impossible to not pick a book from appearance when shopping in a book store, or quickly searching in a library. It's impossible to read every synopsis. 
+They say "Don't judge a book by its cover." One reason for this is because novels are possibly most likely to be judged by first appearance out of any piece of creative writing. It's near impossible to not pick a book by appearance. After all, when shopping in a book store, or quickly searching in a library, it's impossible to read every synopsis. 
 
 Instead of grumbling about this truth, writers should advocate for or select covers that properly represent their story with beauty. 
 
@@ -12,9 +12,9 @@ Instead of grumbling about this truth, writers should advocate for or select cov
 
 
 
-[Admired Author](content/category-05/admired-authors.md)
-[Novels](content/category-05/novels.md)
-[How to Show and Not Tell](content/category-05/show-don't-tell.md)
+[Admired Authors](admired-authors.md)
+[Novels](novels.md)
+[How to Show and Not Tell](show-don't-tell.md)
 
 
 

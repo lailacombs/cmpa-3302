@@ -6,7 +6,7 @@ Unlike prose, which wraps naturally at the right margin, poetry gives you comple
 White space around the text is just as active as the words themselves, giving the reader room to breathe, reflect, and feel emotional weight. Experimenting with staggered margins, stanza breaks, or extra spaces between words can visually mirror the mood of your piece, such as capturing hesitation, silence, or a sudden burst of energy. Reading your draft out loud while testing different line endings helps you hear the natural rhythm and find the shape that best fits your poem's voice (Hazelton, 2014).
 
 
-[How to Read Poetry](content/category-04/how-to-read-poetry.md)
-[How to Write a Poem](content/category-04/how-to-write-a-poem.md)
-[Poetry Inspiration](content/category-04/poetry-inspo.md)
-[What is Poetry](content/category-04/what-is-poetry.md)
+[How to Read Poetry](how-to-read-poetry.md)
+[How to Write a Poem](how-to-write-a-poem.md)
+[Poetry Inspiration](poetry-inspo.md)
+[What is Poetry](what-is-poetry.md)

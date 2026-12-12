@@ -9,7 +9,7 @@ Sometimes the hardest part is the start. There are so many ways to write a poem,
 4. Read through your list of all the things you remember, and choose three of the most interesting things—or have a friend do it for you.
 5. Focus on those three things, which are probably specific images, as you construct a poem about your event or incident. 
 
-[How to Read Poetry](content/category-04/how-to-read-poetry.md)
-[Poetry Inspiration](content/category-04/poetry-inspo.md)
-[Shaping Poetry](content/category-04/shaping-poetry.md)
-[What is Poetry](content/category-04/what-is-poetry.md)
+[How to Read Poetry](how-to-read-poetry.md)
+[Poetry Inspiration](poetry-inspo.md)
+[Shaping Poetry](shaping-poetry.md)
+[What is Poetry](what-is-poetry.md)

@@ -8,6 +8,6 @@ Some journals don't stay private, they become well-known for an opportunity to s
 - **_Letters to a Young Poet_ by Rainer Maria Rilke:** A famous collection of ten letters written to a struggling young writer, blending personal reflection with enduring advice on solitude, art, and living.
 
 
-[How to Journal](content/category-03/how-to-journal.md)
-[Journaling](content/category-03/journaling.md)
-[Journaling Benefits](content/category-03/journaling-benefits.md)
+[How to Journal](how-to-journal.md)
+[Journaling](journaling.md)
+[Journaling Benefits](journaling-benefits.md)

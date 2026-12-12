@@ -6,7 +6,7 @@ You do not need to memorize literary terms or decode dense footnotes to enjoy cl
 Instead of tackling a massive anthology all at once, pick up a small introductory collection or a single famous poem from each writer to build your confidence. Reading a poem once silently for the basic picture and a second time out loud for rhythm makes older language feel much more natural. Starting with curated selections—such as Whitman's _Leaves of Grass_ or Dickinson's selected poems—makes it easy to find the voices that naturally click with you (Penguin Random House, 2023).
 
 
-[How to Write a Poem](content/category-04/how-to-write-a-poem.md)
-[Poetry Inspiration](content/category-04/poetry-inspo.md)
-[Shaping Poetry](content/category-04/shaping-poetry.md)
-[What is Poetry](content/category-04/what-is-poetry.md)
+[How to Write a Poem](how-to-write-a-poem.md)
+[Poetry Inspiration](poetry-inspo.md)
+[Shaping Poetry](shaping-poetry.md)
+[What is Poetry](what-is-poetry.md)

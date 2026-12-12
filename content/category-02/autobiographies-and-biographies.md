@@ -13,6 +13,6 @@ The key distinction between the two lies in authorship. An **autobiography** is 
 
 
 
-[Documentaries](content/category-02/documentaries)
-[Food Writing](content/category-02/food-writing.md)
-[Personal Essays](content/category-02/personal-essays.md)
+[Documentaries](documentaries)
+[Food Writing](food-writing.md)
+[Personal Essays](personal-essays.md)
