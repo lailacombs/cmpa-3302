@@ -1,0 +1,1 @@
+This knowledge base focuses on the skill of creative writing. It organizes my thoughts on various categories of this topic such as creative nonfiction, screenwriting, and prose. It also includes definitions of these subcategories and tips for improving the skill.
