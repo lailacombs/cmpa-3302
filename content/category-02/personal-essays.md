@@ -8,6 +8,6 @@ Beyond traditional narrative essays, writers frequently use **lyric essays** (wh
 
 
 
-[Autobiographies and Biographies](content/category-02/autobiographies-and-biographies.md)
-[Documentaries](content/category-02/documentaries)
-[Food Writing](content/category-02/food-writing.md)
+[Autobiographies and Biographies](autobiographies-and-biographies.md)
+[Documentaries](documentaries)
+[Food Writing](food-writing.md)

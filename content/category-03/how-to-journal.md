@@ -1,7 +1,7 @@
 ---
 title: How to Elevate Your Journal
 ---
-**Journaling** can often become repetitive and therefore tempt writers to swap out documenting moments in their lives for a more creative outlet. However, there are many ways people can elevate their journal, such as through art. 
+**Journaling** can often become repetitive and therefore tempt writers to swap out documenting moments in their lives for a more creative outlet. However, people can elevate their journals in many ways, including through art. 
 
 ![A Journal with black writing](journaling.jpg)
 
@@ -16,6 +16,6 @@ title: How to Elevate Your Journal
 
 
 
-[Beloved Journals](content/category-03/beloved-journals.md)
-[Journaling](content/category-03/journaling.md)
-[Journaling Benefits](content/category-03/journaling-benefits.md)
+[Beloved Journals](beloved-journals.md)
+[Journaling](journaling.md)
+[Journaling Benefits](journaling-benefits.md)

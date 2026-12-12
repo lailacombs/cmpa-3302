@@ -4,7 +4,7 @@ introduction: Scriptwriting is the craft of building visual, dialogue-driven sto
 ---
 ## Scriptwriting Index Page
 
-Content:
+### Related Categories 
 
 [The Challenge of Scriptwriting](the-challenge-of-scriptwriting.md)
 
@@ -15,10 +15,6 @@ Content:
 [From Script to Screen](from-script-to-screen.md)
 
 [What Makes a Good Script](what-makes-a-good-script.md)
-
-## Related Categories 
-
-Many scripts written for the screen or stage are often inspired by [[content/category-02/index|modern or historical events]].
 
 
 

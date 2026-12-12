@@ -8,6 +8,6 @@ The genre spans several distinct formats depending on the writer's focus and per
 
 
 
-[Autobiographies and Biographies](content/category-02/autobiographies-and-biographies.md)
-[Documentaries](content/category-02/documentaries)
-[Personal Essays](content/category-02/personal-essays.md)
+[Autobiographies and Biographies](autobiographies-and-biographies.md)
+[Documentaries](documentaries)
+[Personal Essays](personal-essays.md)

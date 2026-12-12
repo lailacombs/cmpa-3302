@@ -20,7 +20,7 @@ Sara Davidson isn't a very well-known writer, but the episodes she wrote for Dr.
 
 
 
-Jon Erwin is a new favorite for me. I have seen many of his films, such as *Woodlawn* and *I Can Only Imagine*, but it was his most recent project that made me recognize his true talent. *House of David* is a massive success on Prime Video, and Jon Erwin's writing plays a huge role in that. I am always impressed by writers who do more than just write. Jon Erwin is also a producer and co-founder of the production company, Wonder Project
+Jon Erwin is a new favorite for me. I have seen many of his films, such as *Woodlawn* and *I Can Only Imagine*, but it was his most recent project that made me recognize his true talent. *House of David* is a massive success on Prime Video, and Jon Erwin's writing plays a huge role in that. I am always impressed by writers who do more than just write. Jon Erwin is also a producer and co-founder of the production company Wonder Project
  
 >"Just write. It doesn't matter what you write. Just sit at that desk and write." - Emma Thompson
 
