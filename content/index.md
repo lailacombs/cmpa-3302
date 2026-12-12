@@ -4,9 +4,7 @@ introduction: Creative writing is a powerful medium that touches souls through s
 ---
 ## The index page
 
-This is the index page (`content/index.md`) of your knowledge base docs. It serves as the home page for your website.
-
-## Main Categories 
+### Main Categories 
 - **[[category-01/index|Scriptwriting]]**
 - **[[category-02/index|Creative Nonfiction]]**
 - **[[category-02/index|Journaling & Personal Writing]]**
