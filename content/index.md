@@ -7,8 +7,8 @@ introduction: Creative writing is a powerful medium that touches souls through s
 ### Main Categories 
 - **[[category-01/index|Scriptwriting]]**
 - **[[category-02/index|Creative Nonfiction]]**
-- **[[category-02/index|Journaling & Personal Writing]]**
-- **[[category-02/index|Poetry]]**
-- **[[category-02/index|Prose]]**
+- **[[category-03/index|Journaling & Personal Writing]]**
+- **[[category-04/index|Poetry]]**
+- **[[category-05/index|Prose]]**
 
 [References](References)
