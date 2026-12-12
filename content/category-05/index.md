@@ -6,7 +6,7 @@ introduction: Prose is everyday writing structured in natural sentences and para
 
 ### Related Categories
 
-[Admired Author](admired-authors.md)
+[Admired Authors](admired-authors.md)
 [Judging Covers](judged-covers.md)
 [Novels](novels.md)
 [How to Show and Not Tell](show-don't-tell.md)
